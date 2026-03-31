@@ -1,0 +1,16 @@
+=============================================
+남원시 농촌관광 관리시스템 설정 메모
+=============================================
+[Google Sheets]
+스프레드시트 ID = 1mM82cU3KHvV1AnqrUTo_kw75F2xMeldXu0YoutJNiqE
+
+
+[Google Drive 폴더 ID]
+루트 = 
+견적서     = 16uKvCmmq3nfQtEiU97Kz-6UvrHBsZ4OB
+청구서     = 1MASrtzkaaWoPisImRIPKTjvwl61GUd0W
+체험사진   = 1ZlKBby-xmJwJYdV_2k4Cp7_UA1yFFID7
+지출계획서 = 1DMIp5442YlVVMuea0iVTGoqq07MiOBfV
+
+[Google Apps Script]
+https://script.google.com/macros/s/AKfycbyw3C_YIRnfmpT2NnH8yPUNZgdMsdqRRsRt1aKW2uSOLsFEKOHSm72vL7kzk_aZ1nZJ/exec
